@@ -1,2 +1,2 @@
-/* Compatibility for cached pages that still link to this URL. */
-@import url("site.a421a7e2.css");
+/* Compatibility for pages cached before this stylesheet version. */
+@import url("site.e82197ac.css");
